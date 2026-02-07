@@ -1,0 +1,15 @@
+{% extends 'backend/admin/layout.html.twig' %}
+
+{% block page_title %}Rendez-vous{% endblock %}
+
+{% block content %}
+<h4 class="fw-bold py-3 mb-4">Créer un rendez-vous</h4>
+
+<div class="card">
+  <div class="card-body">
+    {{ include('backend/rendez_vous/_form.html.twig', {button_label: 'Enregistrer'}) }}
+  </div>
+</div>
+
+<a class="btn btn-secondary mt-3" href="{{ path('app_rendez_vous_index') }}">⬅ Retour</a>
+{% endblock %}
