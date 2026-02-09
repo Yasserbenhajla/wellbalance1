@@ -22,30 +22,9 @@
         <ul class="navbar-nav flex-row align-items-center">
 
             <!-- Profile -->
-            <li class="nav-item dropdown-user dropdown">
-                <a class="nav-link dropdown-toggle hide-arrow"
-                   data-bs-toggle="dropdown">
-                    <div class="avatar avatar-online">
-                        <img src="{{ asset('assets_backend/img/avatars/1.png') }}"
-                             class="rounded-circle">
-                    </div>
-                </a>
-
-                <ul class="dropdown-menu dropdown-menu-end">
-                    <li>
-                        <a class="dropdown-item" href="{{ path('admin_profile') }}">
-                            <i class="bx bx-user me-2"></i>
-                            <span>My Profile</span>
-                        </a>
-                    </li>
-                    <li><div class="dropdown-divider"></div></li>
-                    <li>
-                        <a class="dropdown-item" href="{{ path('app_logout_admin') }}">
-                            <i class="bx bx-power-off me-2"></i>
-                            <span>Logout</span>
-                        </a>
-                    </li>
-                </ul>
+            <!-- Profile dropdown removed as related controllers were deleted -->
+            <li class="nav-item">
+                 <span class="nav-link">Admin</span>
             </li>
 
         </ul>
